@@ -11,6 +11,6 @@
 ### [LCD Display](https://github.com/hamletje/super_arduino/wiki/LCD-Setup)
 
 # Conclusion
-### [Defensive Programming](https://github.com/hamletje/super_arduino/wiki/Defensive-Programming-Techniques)<br/>
+### [Testing](https://github.com/hamletje/super_arduino/wiki/Testing)<br/>
 ### [Reference](https://github.com/hamletje/super_arduino/wiki/Reference-Works)<br/>
 
