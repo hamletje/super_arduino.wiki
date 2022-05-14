@@ -1,18 +1,17 @@
 # Overview
-### [Welcome]() <br/>
-### [Meet The Team!]()<br/>
-### [Video Demonstration]() <br/>
+### [Welcome](https://github.com/hamletje/super_arduino/wiki/Welcome!) <br/>
+### [Video Demonstration](https://github.com/hamletje/super_arduino/wiki/Video-Demonstration) <br/>
 
 # Hardware
-### [First Attempt]() <br/>
-### [Alternative Option]() <br/>
+### [Parts](https://github.com/hamletje/super_arduino/wiki/Parts)<br/>
+### [Schematic](https://github.com/hamletje/super_arduino/wiki/Schematic) <br/>
 
 # Software
-### [Flowchart and Library]()
+### [Flowchart]()
+### [Coding in Arduino IDE](https://github.com/hamletje/super_arduino/wiki/Coding)
 ### [LCD Display]()
-### [Putting Everything Together]()
 
 # Conclusion
-### [Summary]()<br/>
-### [Reference]()<br/>
+### [Defensive Programming](https://github.com/hamletje/super_arduino/wiki/Defensive-Programming-Techniques)<br/>
+### [Reference](https://github.com/hamletje/super_arduino/wiki/Reference-Works)<br/>
 
