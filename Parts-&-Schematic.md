@@ -10,6 +10,8 @@ The left-most button was used to duck under birds, while the right one was used 
 
 ![image](https://user-images.githubusercontent.com/98726670/168407964-ddc12090-ebb6-44d3-8881-5796799f0e6f.png)
 
+Once everything is connected as in the schematic, you can download the code and header files on [this page](https://github.com/hamletje/super_arduino) and you'll be all set!
+
 # Parts
 
 The individual parts are listed below:
