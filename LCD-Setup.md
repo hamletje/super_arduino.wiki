@@ -1,4 +1,4 @@
-# How does it work with the Arduino?
+# How does it connect to the Arduino?
 
 The LCDs have a parallel interface, meaning that the microcontroller has to manipulate several interface pins at once to control the display. The interface consists of the following pins:
 
