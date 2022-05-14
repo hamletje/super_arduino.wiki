@@ -4,7 +4,11 @@ Here is a picture of the full game board:
 
 <img src = "https://user-images.githubusercontent.com/98726670/168407828-8bb126f5-50e4-43a5-9b7a-094970c7e1d4.jpg" height = "250">
 
-The left-most button was used to duck under birds, while the right one was used to jump over other obstacles. The piezo buzzer at the top right delivered different frequencies based on your activity (jump, duck, hitting an obstacle). The LCD screen was the display and the potentiometer controlled the brightness of the screen.
+The left-most button was used to duck under birds, while the right one was used to jump over other obstacles. The piezo buzzer at the top right delivered different frequencies based on your activity (jump, duck, hitting an obstacle). The LCD screen was the display and the potentiometer controlled the brightness of the screen. The schematic gives us a clearer picture of this.
+
+# Schematic
+
+![image](https://user-images.githubusercontent.com/98726670/168407964-ddc12090-ebb6-44d3-8881-5796799f0e6f.png)
 
 # Parts
 
