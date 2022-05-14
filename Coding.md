@@ -1,8 +1,14 @@
 # Where it starts
+* We retrieve the header files of the Liquid Crystal Display and Pitches for the sound.
+* The pins for the LCD are set as well as the piezo buzzer, jump button, and duck button.
+* The pitches for each action as well as their duration are set.
+* Jump length on-screen and tick speed are set.
 
 ![image](https://user-images.githubusercontent.com/98726670/168439324-0bd1cfe7-d10b-498e-8267-e3fccd555c18.png)
 
-# Bit Mapping
+# Drawing Characters
+
+* We create the shapes of the stick figure (standing/jumping/ducking), Wall, and birds by mapping them out on the LCD screen.
 
 ![image](https://user-images.githubusercontent.com/98726670/168439367-40afd5e6-9c2d-415d-aaa4-8e7d2410cc47.png)
 
