@@ -1,1 +1,1 @@
-ccc
+This page is dedicated to the video demonstration of the game working. Check it out on youtube here.
