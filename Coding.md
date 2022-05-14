@@ -15,10 +15,6 @@
 
 ![image](https://user-images.githubusercontent.com/98726670/168439388-f5a96ccc-d201-421a-9e89-8f8f5eb84ea9.png)
 
-# Other Variables
-
-![image](https://user-images.githubusercontent.com/98726670/168439411-10d83a6f-c702-46d3-99f4-b7fdd8026201.png)
-
 
 # Setup
 * Input and output pins are set up
@@ -30,13 +26,14 @@
 
 # Functions
 * First we generate an obstacle with the function "drawSprite". A sprite, in coding, is a two-dimensional image or animated image that plays a specific role, often independently manipulated, within a larger image environment.
-* 
+* Displays one of the obstacles on screen and ensures that there is enough clearance between obstacles to give the player a fair chance to pass through them.
 
 ![image](https://user-images.githubusercontent.com/98726670/168440090-6f197ade-6814-4086-b031-332838edae3b.png)
 
+* The score is displayed at the top of the screen
+* The bottom says "Jump to Continue" and waits for an impulse from the button to reset and proceed.
 
 ![image](https://user-images.githubusercontent.com/98726670/168440098-8d888da0-664c-4349-bfe5-b411f23aab65.png)
-
 
 
 * We check whether any button is pressed, the corresponding function is called which influences the character to jump/duck and the sound is implemented on the buzzer.
