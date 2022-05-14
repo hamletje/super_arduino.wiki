@@ -44,6 +44,10 @@
 ![image](https://user-images.githubusercontent.com/98726670/168430987-3a35c352-4781-4d26-846b-09cc7639544e.png)
 
 # Main Loop
+* Here we check the state of the player
+* Generate an obstacle pseudo-randomly and gradually cause them to move left on the screen by subtracting from the set position variables.
+* If the obstacle is cleared (hill has passed character position and character is down from jump/ up from ducking), we increase the score by 1.
+* The jump phase and game speed increase after each loop
 
 ![image](https://user-images.githubusercontent.com/98726670/168440120-6e5defe3-74ee-4f37-b5fc-855c8a237007.png)
 
