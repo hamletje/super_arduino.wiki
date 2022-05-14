@@ -9,7 +9,7 @@
 # Software
 ### [Flowchart]()
 ### [Coding in Arduino IDE](https://github.com/hamletje/super_arduino/wiki/Coding)
-### [LCD Display]()
+### [LCD Display](https://github.com/hamletje/super_arduino/wiki/LCD-Setup)
 
 # Conclusion
 ### [Defensive Programming](https://github.com/hamletje/super_arduino/wiki/Defensive-Programming-Techniques)<br/>
