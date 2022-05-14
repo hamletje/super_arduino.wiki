@@ -3,8 +3,7 @@
 ### [Video Demonstration](https://github.com/hamletje/super_arduino/wiki/Video-Demonstration) <br/>
 
 # Hardware
-### [Parts](https://github.com/hamletje/super_arduino/wiki/Parts)<br/>
-### [Schematic](https://github.com/hamletje/super_arduino/wiki/Schematic) <br/>
+### [Parts & Schematic](https://github.com/hamletje/super_arduino/wiki/Parts)<br/>
 
 # Software
 ### [Flowchart]()
