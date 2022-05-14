@@ -5,6 +5,7 @@
 # Hardware & Software
 ### [Parts & Schematic](https://github.com/hamletje/super_arduino/wiki/Parts-&-Schematic)<br/>
 ### [LCD Display](https://github.com/hamletje/super_arduino/wiki/LCD-Setup)<br/>
+### [Code](https://github.com/hamletje/super_arduino/wiki/Coding)<br/>
 
 # Conclusion
 ### [Testing](https://github.com/hamletje/super_arduino/wiki/Testing)<br/>
