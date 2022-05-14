@@ -2,13 +2,9 @@
 ### [Welcome](https://github.com/hamletje/super_arduino/wiki/Welcome!) <br/>
 ### [Video Demonstration](https://github.com/hamletje/super_arduino/wiki/Video-Demonstration) <br/>
 
-# Hardware
+# Hardware & Software
 ### [Parts & Schematic](https://github.com/hamletje/super_arduino/wiki/Parts-&-Schematic)<br/>
-
-# Software
-### [Flowchart]()
-### [Coding in Arduino IDE](https://github.com/hamletje/super_arduino/wiki/Coding)
-### [LCD Display](https://github.com/hamletje/super_arduino/wiki/LCD-Setup)
+### [LCD Display](https://github.com/hamletje/super_arduino/wiki/LCD-Setup)<br/>
 
 # Conclusion
 ### [Testing](https://github.com/hamletje/super_arduino/wiki/Testing)<br/>
